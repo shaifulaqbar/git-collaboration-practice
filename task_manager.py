@@ -85,7 +85,7 @@ class TaskManager:
             return
         
         print("\n" + "="*60)
-        print("📋 TASK OVERVIEW")  # Change this line
+        print("📋 MY TASK OVERVIEW")  # Combined version
         print("="*60)
         
         for idx, task in enumerate(self.tasks, 1):
